@@ -1,0 +1,95 @@
+\documentclass{beamer}
+
+\usetheme{Madrid}
+\definecolor{ao(english)}{rgb}{0.0, 0.5, 0.0}
+
+
+\usepackage{tikz}
+\usepackage{graphics}
+
+\title[Online Grpah Exploration]{Online graph exploration on trees, unicyclic graphs and cactus graphs}
+\author[MHR, AMH]{Md.Mahedi Hasan Rigan(1705031)\\ Asif Mustafa Hassan(1705041)}
+\institute[CSE, BUET]{Department of Computer Science and Engineering\\
+Bangladesh University of Engineering and Technology\\
+Dhaka-1205, Bangladesh}
+\date{\today}
+
+\begin{document}
+\frame{\titlepage}
+
+
+\begin{frame}{An example}
+    \begin{figure}
+        %\centering
+        % \begin{tikzpicture}
+        %     \node[inner sep=0pt] (robot) at (-1,0) {\includegraphics[scale=0.06]{robot4.jpg}};
+        % \end{tikzpicture}
+        
+        
+        \begin{tikzpicture}[scale=0.8]
+        
+        %        slide 1
+        \node[circle, draw, minimum size = 6mm, fill=red] at (0,0) (v1) {\scriptsize \textcolor{white}{V1}};
+        \onslide<1-2>\node[inner sep=0pt] (robot) at (-1,0) {\includegraphics[scale=0.06]{robot4.jpg}};\pause
+    
+        %        slide 2
+        \node[circle, draw, minimum size = 4mm, fill=black!60!green] at (2,2) (v2) {\scriptsize \textcolor{white}{V2}};
+        \node[circle, draw, minimum size = 4mm, fill=black!60!green] at (2,-2) (v3) {\scriptsize \textcolor{white}{V3}};
+        \draw[dashed] (v1) -- (v2);
+        \draw[dashed] (v1) -- (v3);\pause
+        
+        
+        
+        \node[circle, draw, minimum size = 6mm] at (0,0) (v1) {\scriptsize V1};
+        \node[circle, draw, minimum size = 4mm, fill=red] at (2,2) (v2) {\scriptsize \textcolor{white}{V2}};
+        \draw[] (v1) -- (v2);
+        \node[circle, draw, minimum size = 4mm] at (5,2) (v4) {\scriptsize V4};
+        \node[circle, draw, minimum size = 4mm] at (8,2) (v7) {\scriptsize V7};
+        \node[circle, draw, minimum size = 4mm] at (10,0) (v9) {\scriptsize V9};
+        \node[circle, draw, minimum size = 4mm] at (5,-2) (v6) {\scriptsize V6};
+        \node[circle, draw, minimum size = 4mm] at (5,0) (v5) {\scriptsize V5};
+        \node[circle, draw, minimum size = 4mm] at (8,-2) (v8) {\scriptsize V8};
+        
+        
+        \draw[] (v2) -- (v3);
+        \draw[] (v2) -- (v4);
+        \draw[] (v4) -- (v7);
+        \draw[] (v4) -- (v5);
+        \draw[] (v8) -- (v7);
+        \draw[] (v3) -- (v5);
+        \draw[] (v5) -- (v6);
+        \draw[] (v6) -- (v3);
+        \draw[] (v6) -- (v8);
+        \draw[] (v9) -- (v8);
+        \draw[] (v7) -- (v9);
+        \draw[] (v4) -- (v8);
+        
+            
+    \end{tikzpicture}
+        \caption{Online exploratoin example}
+        \label{fig:online_Exploration}
+    \end{figure}
+\end{frame}
+
+
+% \begin{frame}{Graph}
+%     \begin{tikzpicture}
+%         \node[circle, draw, minimum size = 6mm] at (0,0) (v1) {V1};
+%         \node[circle, draw, minimum size = 6mm] at (2,2) (v2) {V2};
+%         \node[circle, draw, minimum size = 6mm] at (2,-2) (v3) {V3};
+%         \node[circle, draw, minimum size = 6mm] at (5,2) (v4) {V1};
+%         \node[circle, draw, minimum size = 6mm] at (8,2) (v5) {V1};
+%         \node[circle, draw, minimum size = 6mm] at (10,0) (v6) {V1};
+%         \node[circle, draw, minimum size = 6mm] at (5,-2) (v7) {V1};
+%         \node[circle, draw, minimum size = 6mm] at (5,0) (v8) {V1};
+%         \node[circle, draw, minimum size = 6mm] at (8,-2) (v9) {V1};
+%         % \node[inner sep=0pt] (russell) at (0.5,0.5)
+%         % {\includegraphics[scale=0.08]{robot4.jpg}};
+%         % \node[circle, draw, minimum size = 6mm] at (2,2) (v2) {V2};
+%         % \node[circle, draw, minimum size = 6mm] at (2,-2) (v3) {V3};
+%         % \draw[] (v1)--(v2);
+%         % \draw[] (v1) -- (v3);
+        
+%     \end{tikzpicture}
+% \end{frame}
+\end{document}
